@@ -1,0 +1,62 @@
+button {
+    background-color: #343a40;
+    border-color: #343a40;
+    color: #fff;
+    width: 200px;
+    height: 50px;
+    border-radius: 10px;
+    cursor: pointer; 
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #6c757d; 
+    border-color: #6c757d;
+}
+
+/* SOMENTE o botão Gerar */
+#botao {
+    margin-top: -400px;
+}
+
+/* Botão Gerar outra */
+#btnOutra {
+    margin-top: 15px;
+    display: none;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#caixaTexto {
+  display: none;
+  margin-top: 15px;
+}
+
+#caixaTexto input {
+  width: 200px;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+#palavra {
+  font-size: 22px;
+  font-weight: arial;
+  margin-bottom: 10px;
+}
+
+#resultado {
+  margin-top: 10px;
+  font-size: 16px;
+}
